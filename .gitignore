@@ -1,0 +1,19 @@
+print ("==== calculadora ====")
+while True:
+    es  = input("+, -, *, sair")
+    if es == "sair":
+        print ("saindo ....")
+        break
+  
+    s1 = int(input("digite um numero"))
+    s2 = int(input("outro numero"))
+    
+    if es == "+":
+        print ("resultado", s1 + s2)
+    elif es == "-":
+        print ("resultado", s1 - s2)
+    elif es == "*":
+        print ("resultado", s1 * s2)
+    else:
+        print ("erro")
+    
